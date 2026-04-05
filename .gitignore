@@ -1,0 +1,31 @@
+﻿# --- Java & Servlets ---
+*.class
+*.war
+*.ear
+*.jar
+
+# --- Carpetas de compilación y salida ---
+bin/
+build/
+target/
+out/
+
+# --- IDEs (Eclipse, IntelliJ, VS Code) ---
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+.metadata/
+
+# --- Configuración de Base de Datos (SENSible) ---
+hibernate.cfg.xml.local
+config.properties
+
+# --- Sistema y Temporales ---
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/
